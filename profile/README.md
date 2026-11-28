@@ -1,3 +1,5 @@
+![Cabecera de MURUNTU Labs](https://raw.githubusercontent.com/muruntulabs/.github/main/profile/Banner%20aziendale%20con%20ritratto%20e%20IA.png)
+
 # MURUNTU Labs
 
 ### Tecnología cercana para personas con grandes ideas.
